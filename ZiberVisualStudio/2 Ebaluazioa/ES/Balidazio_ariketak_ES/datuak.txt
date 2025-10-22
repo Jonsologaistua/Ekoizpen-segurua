@@ -1,0 +1,7 @@
+Izena: a | Abizena: d | Adina: 1 | Email: s23@un.e | NAN: s
+Izena: a | Abizena: d | Adina: 1 | Email: s23@un.e | NAN: s
+Izena: a | Abizena: b | Adina: 1 | Email: ds@fds.com | NAN: dfe
+Izena: a | Abizena: b | Adina: 1 | Email: ds@fds.com | NAN: 999999999R
+Izena:  | Abizena: ads | Adina: 23 | Email: ds@fds.com | NAN: 888888888R
+Izena: sdgfd | Abizena: &lt;b&gt;ads&lt;b&gt; | Adina: 23 | Email: ds@fds.com | NAN: 888888888R
+Izena: sdgfd | Abizena: &lt;b&gt;ads&lt;b&gt; | Adina: 23 | Email: ds@fds.com | NAN: 888888888R

